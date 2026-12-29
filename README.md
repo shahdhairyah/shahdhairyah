@@ -1,99 +1,94 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a2e,100:8b6f3f&height=200&section=header&text=Dhairya%20Shah&fontSize=46&fontColor=D4AF37&animation=fadeIn&fontAlignY=36&desc=Full-Stack%20Developer%20%7C%20Computer%20Engineering%20Student&descAlignY=56&descSize=17&fontFamily=serif" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=14110F&height=260&text=Shah%20Dhairya&fontSize=72&fontColor=C9A24B&fontAlignY=42&desc=Full-stack%20developer%20%7C%20Computer%20Engineering%20student&descSize=20&descAlignY=68&animation=fadeIn" alt="Shah Dhairya, full-stack developer and Computer Engineering student" width="100%" />
 
-<a href="https://linkedin.com/in/shahdhairyah"><img src="https://img.shields.io/badge/LinkedIn-shahdhairyah-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:your-email@example.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="#"><img src="https://img.shields.io/badge/Portfolio-Visit%20Site-8B6F3F?style=for-the-badge&logo=safari&logoColor=white" /></a>
+<img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&italic=true&size=24&duration=3500&pause=900&color=C9A24B&center=true&vCenter=true&width=700&lines=Ships+for+real+gates%2C+campuses+and+workshops.;React+%C2%B7+TypeScript+%C2%B7+PHP+%C2%B7+MySQL+%C2%B7+Supabase" alt="Ships for real gates, campuses and workshops" />
 
-</div>
-
-<br/>
-
-## About Me
-
-I'm a Computer Engineering student at **A.D. Patel Institute of Technology (ADIT)**, Anand — affiliated with **CVM University** — and a Full-Stack Developer building production-style web applications with React, PHP, and MySQL. My work spans academic systems, developer tooling, and interactive front-end experiments, with a growing focus on clean architecture and polished UI.
-
-- 🎓 Computer Engineering student, ADIT (CVM University), Anand, Gujarat
-- 💼 Full-Stack Developer — React.js · PHP · MySQL
-- 🏢 Affiliated with **InnoBrain Technologies**
-- 🏆 **Gujarat Gaurav Award '26** recipient
-
-<br/>
-
-## Currently
-
-- 🛠️ Building **ADIT-CMS**, a full College Management System for ADIT — 10 modules (Student, Faculty, HOD, Department, Administration, Library, Examination, Finance, Timetable/Academic, Branch Management) across 5 engineering branches (CE, EC, ME, EE, IT)
-- 🎨 Rebuilding my personal portfolio around a **Luxury Editorial** design direction — serif typography, dark warm tones, antique gold accents
-- 📚 Studying for GATE CSE 2028 alongside coursework and project work
-
-<br/>
-
-## Tech Stack
-
-<div align="center">
-
-**Frontend**
-<br/>
-<img src="https://img.shields.io/badge/React.js-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-<img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" />
-<img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
-<img src="https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-
-**Backend & Database**
-<br/>
-<img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-<img src="https://img.shields.io/badge/Razorpay-02042B?style=for-the-badge&logo=razorpay&logoColor=white" />
-
-**Tools & Platforms**
-<br/>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" />
+<p>
+<a href="https://shahdhairyah.in">Portfolio</a> &nbsp;✦&nbsp;
+<a href="https://linkedin.com/in/shahdhairyah">LinkedIn</a> &nbsp;✦&nbsp;
+<a href="https://shahdhairyah.in/Dhairya-Shah-Resume.pdf">Résumé</a> &nbsp;✦&nbsp;
+<a href="mailto:admin@shahdhairyah.in">admin@shahdhairyah.in</a>
+</p>
 
 </div>
 
-<br/>
+## I. The editor’s note
 
-## Featured Projects
+I’m a Computer Engineering student at **A.D. Patel Institute of Technology** (CVM University), Anand, Gujarat, and a full-stack developer affiliated with **InnoBrain Technologies**. I like software that has to survive real users: a queue at an event gate, a department’s attendance register, a workshop floor.
 
-| Project | Description | Stack |
+```ts
+const dhairya = {
+  building: ["EntryGo", "ADIT CMS", "FQR"],
+  studyingFor: "GATE CSE 2028",
+  designTaste: "luxury editorial: serif, warm dark, antique gold",
+};
+```
+
+## II. Cover stories
+
+### 🎟️ [EntryGo](https://github.com/shahdhairyah/EntryGo) · *Great events. Seamless entry.*
+Event operations, digital passes and real-time gate admission, with any phone as the scanner.
+`JavaScript` `Supabase` · **[Live →](https://entrygo.live)**
+
+```mermaid
+flowchart LR
+  A[Organiser adds guests] --> B[Each guest gets a QR pass]
+  B --> C[Gate phone scans]
+  C -->|first scan| D[✅ Admit]
+  C -->|repeat scan| E[⛔ Reject]
+```
+
+### 🎓 [ADIT CMS](https://github.com/shahdhairyah/CMS)
+Role-based college management for students, faculty, HOD, admins and librarians: attendance, assignments, fees, library, exams and reports. Some admin and librarian screens are still in progress.
+`React` `PHP` `MySQL` · **[Live →](https://adit.shahdhairyah.in)**
+
+### 🛠️ [ITI SkillTrack](https://github.com/shahdhairyah/ITI_SkillTrack_SSIP_2025_SFIC_2026)
+Practical training, attendance and competency records for Industrial Training Institutes, with geo-tagged photo proof and dual approval.
+`React` `PHP` `MySQL` · **[Live →](https://iti.rf.gd)**
+
+## III. The lab
+
+| Project | What it explores | Built with |
 |---|---|---|
-| **[ADIT-CMS — College Management System](#)** | End-to-end campus management platform for ADIT covering academics, administration, library, exams, finance, and timetabling across 5 engineering branches. | React.js · PHP · MySQL · Razorpay |
-| **[Centralized Dashboard](#)** | Unified dashboard consolidating key data and controls into a single interface. | React.js · Vite · Tailwind CSS |
-| **[AI Fruit Ninja](#)** | Browser-based reimagining of the classic slicing game with AI-driven interaction. | JavaScript · HTML5 · CSS3 |
-| **[OTP Verification System](#)** | Secure one-time-password generation and verification flow for user authentication. | PHP · MySQL |
-| **[Smart Home System](#)** | Interface and control layer for simulated smart-home device management. | React.js · JavaScript |
-| **[Weather Application](#)** | Real-time weather lookup app with a clean, responsive UI. | React.js · Tailwind CSS |
+| [**BHU-NEXA**](https://github.com/shahdhairyah/SIH16-2026) | Land-acquisition workflow with GIS mapping (SIH 2026 prototype, demo data) | TypeScript, Leaflet |
+| [**SentinelAudit AI**](https://github.com/shahdhairyah/sih26155) · [demo](https://sih26155.vercel.app) | Multi-vendor network config compliance auditor, fully in the browser | React |
+| [**FQR**](https://github.com/shahdhairyah/FQR) | Restaurant scan-and-order system, early phase | TypeScript, Supabase |
+| [**Renewable Forecasting**](https://github.com/shahdhairyah/hackout-26) · [demo](https://techx26.vercel.app) | Dashboard frontend for grid-operator forecasting | React, Vite |
+| [**LEDGER**](https://github.com/shahdhairyah/6Hours-frontendarena-Hackathon) | “Your Life, In Receipts”, an interactive story | JavaScript |
+| [**Virasat Atlas**](https://github.com/shahdhairyah/Hackcult_2026_IIT_Gandhinagar_Virasat_Atlas) | Hackcult 2026, IIT Gandhinagar | PHP |
 
-<sub>*Replace the `#` links above with your actual repository URLs.*</sub>
+## IV. Honours
 
-<br/>
+| Year | Milestone |
+|:--:|---|
+| **2026** | 🏛️ Gujarat Gaurav Award, for a Smart Gujarat urban water-logging project |
+| **2025** | ⚡ CVMU Hackathon, among the top 181 teams |
+| **2024** | 💡 Creato State Innovation Award |
+| **2023** | 🏆 SSIP Hackathon, 4th place in sector |
 
-## GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=shahdhairyah&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="48%" />
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=shahdhairyah&theme=tokyonight&hide_border=true" width="48%" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shahdhairyah&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
-
-</div>
-
-<br/>
-
-## Connect With Me
+## V. The toolkit
 
 <div align="center">
 
-<a href="https://linkedin.com/in/shahdhairyah"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:your-email@example.com"><img src="https://img.shields.io/badge/Email-Reach%20Out-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<img src="https://skillicons.dev/icons?i=react,ts,js,vite,tailwind,html,css&theme=dark" alt="React, TypeScript, JavaScript, Vite, Tailwind, HTML, CSS" />
+<br/>
+<img src="https://skillicons.dev/icons?i=php,mysql,postgres,supabase,cloudflare,vercel,git,github&theme=dark" alt="PHP, MySQL, PostgreSQL, Supabase, Cloudflare, Vercel, Git, GitHub" />
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a2e,100:8b6f3f&height=100&section=footer" width="100%"/>
+<details>
+<summary><b>📎 From the archive</b></summary>
+<br/>
+
+[Smart Assignments Submission System](https://github.com/shahdhairyah/Smart_Assignments_Submission_System) · [Expense Tracker](https://github.com/shahdhairyah/Expense-Tracker) · [Attendance System](https://github.com/shahdhairyah/Attendance-system) · [Weather App](https://github.com/shahdhairyah/Weather-App)
+
+</details>
+
+---
+
+<div align="center">
+
+*Have a problem worth building for?* **[Write to me →](mailto:admin@shahdhairyah.in)**
+
+</div>
